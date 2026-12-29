@@ -1,5 +1,5 @@
-:HL["/osiyoburger/_next/static/chunks/3cme09bdae3ol.css","style"]
+:HL["/osiyoburger/_next/static/chunks/19s957gz50s0p.css","style"]
 :HL["/osiyoburger/_next/static/chunks/0kwjfpa-_6gcp.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"cGaauevSckWMim-MfZKER","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"B-6EPmfkM7sSqOzeC6_Kz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
