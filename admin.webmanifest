@@ -1,0 +1,37 @@
+{
+ "id": "/osiyoburger/admin/",
+ "name": "OSIYO: заказы",
+ "short_name": "Заказы",
+ "lang": "ru",
+ "start_url": "/osiyoburger/admin/",
+ "scope": "/osiyoburger/admin/",
+ "display": "standalone",
+ "background_color": "#101c18",
+ "theme_color": "#1a2c26",
+ "icons": [
+  {
+   "src": "/osiyoburger/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/osiyoburger/icon-192-full.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/osiyoburger/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/osiyoburger/icon-512-full.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
